@@ -25,4 +25,5 @@ public class PlayerMovement : MonoBehaviour
     {
         currentInput = value.Get<Vector2>();
     }
+    
 }
